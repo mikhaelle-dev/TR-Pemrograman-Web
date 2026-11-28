@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#edf2ea"/>
+  <rect x="218" y="112" width="204" height="204" rx="28" fill="#dfe8dc"/>
+  <path d="M320 260c-3-54 21-91 74-112-2 48-26 81-74 98m0 15c2-42-17-69-57-83 1 36 20 62 57 74" fill="none" stroke="#587449" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+  <path d="M320 260v33" fill="none" stroke="#587449" stroke-linecap="round" stroke-width="12"/>
+  <text x="320" y="370" fill="#344f38" font-family="system-ui,sans-serif" font-size="24" font-weight="600" text-anchor="middle">Foto produk</text>
+</svg>
